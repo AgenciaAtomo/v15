@@ -1,0 +1,6 @@
+{
+  "rewrites": [{ "source": "/(.*)", "destination": "/atomo-finance-app.html" }],
+  "functions": {
+    "api/analisar-extrato.js": { "maxDuration": 30 }
+  }
+}
